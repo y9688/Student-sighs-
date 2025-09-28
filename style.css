@@ -1,0 +1,219 @@
+body {
+    direction: rtl;
+    font-family: 'Cairo', Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    transition: background 0.5s;
+}
+
+.navbar {
+    background: #2d4373;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 13px;
+    margin: 0;
+    padding: 0;
+}
+.navbar li {
+    display: inline;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.05em;
+    padding: 14px 12px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+.navbar a:hover,
+.navbar a.active {
+    background: #415a99;
+}
+#themeSwitcher {
+    background: #fff;
+    color: #2d4373;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 7px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-left: 5px;
+    transition: background 0.3s;
+}
+#themeSwitcher:hover {
+    background: #dbe1f3;
+}
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    box-shadow: 0 0 10px #ddd;
+    padding: 30px;
+    border-radius: 10px;
+}
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+h1 {
+    color: #2d4373;
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+h2 {
+    color: #555;
+    font-size: 1.3em;
+    margin-top: 0;
+}
+h3, h4 {
+    color: #2d4373;
+    margin-bottom: 10px;
+}
+section {
+    margin-bottom: 25px;
+}
+p, li {
+    color: #333;
+    line-height: 2.0;
+    font-size: 1.08em;
+}
+ul {
+    padding-right: 18px;
+}
+.main-img, .author-img {
+    display: block;
+    margin: 24px auto;
+    max-width: 380px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 12px #dbe1f3;
+}
+footer {
+    text-align: center;
+    color: #888;
+    margin-top: 40px;
+    font-size: 0.95em;
+}
+button, input, textarea {
+    font-family: inherit;
+}
+button[type="submit"], #motivateBtn {
+    background: #2d4373;
+    color: #fff;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-size: 1em;
+    margin: 10px 0 0 0;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button[type="submit"]:hover, #motivateBtn:hover {
+    background: #415a99;
+}
+input, textarea {
+    width: 100%;
+    padding: 9px;
+    margin: 7px 0;
+    border: 1px solid #bfc6dd;
+    border-radius: 7px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border 0.3s;
+}
+input:focus, textarea:focus {
+    border-color: #2d4373;
+    outline: none;
+}
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+.motivate {
+    margin-top: 15px;
+    color: #008000;
+    font-weight: bold;
+    font-size: 1.1em;
+    min-height: 35px;
+}
+#opinionsList {
+    margin-top: 22px;
+    background: #f3f6fd;
+    border-radius: 9px;
+    padding: 15px;
+}
+.opinion-item {
+    border-bottom: 1px solid #bfc6dd;
+    padding: 7px 0;
+}
+.opinion-item:last-child {
+    border-bottom: none;
+}
+#contactResult {
+    margin-top: 16px;
+    color: #2d4373;
+    font-weight: bold;
+    font-size: 1em;
+}
+@media (max-width: 900px) {
+    .container {
+        max-width: 95vw;
+        padding: 12px;
+    }
+    .main-img, .author-img {
+        max-width: 96vw;
+    }
+    .navbar ul {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
+body.dark-theme {
+    background: #232b3a;
+}
+body.dark-theme .container {
+    background: #323e54;
+    color: #fff;
+}
+body.dark-theme h1, .dark-theme h2, .dark-theme h3, .dark-theme h4 {
+    color: #fbc02d;
+}
+body.dark-theme p, .dark-theme li {
+    color: #e3e3e3;
+}
+body.dark-theme .navbar {
+    background: #1b2230;
+}
+body.dark-theme .navbar a,
+body.dark-theme #themeSwitcher {
+    color: #ffe082;
+}
+body.dark-theme .navbar a:hover,
+body.dark-theme .navbar a.active {
+    background: #3a4661;
+}
+body.dark-theme button[type="submit"], .dark-theme #motivateBtn {
+    background: #fbc02d;
+    color: #232b3a;
+}
+body.dark-theme #opinionsList {
+    background: #2d364b;
+}
+body.dark-theme input, .dark-theme textarea {
+    background: #283144;
+    color: #ffe082;
+    border-color: #3a4661;
+}
+body.dark-theme input:focus, .dark-theme textarea:focus {
+    border-color: #fbc02d;
+}
+body.dark-theme #contactResult {
+    color: #ffe082;
+}

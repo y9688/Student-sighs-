@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تواصل معنا | تناهيد طالب</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="tanahid.html">تناهيد الطالب</a></li>
+            <li><a href="author.html">عن الكاتب</a></li>
+            <li><a href="motivation.html">صفحة التحفيز</a></li>
+            <li><a href="opinions.html">آراء الطلاب</a></li>
+            <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+        <button id="themeSwitcher">تغيير الثيم</button>
+    </nav>
+    <div class="container">
+        <header>
+            <h1>تواصل معنا</h1>
+        </header>
+        <main>
+            <section>
+                <form id="contactForm">
+                    <input type="text" id="contactName" placeholder="اسمك" required>
+                    <input type="email" id="contactEmail" placeholder="بريدك الإلكتروني" required>
+                    <textarea id="contactMsg" placeholder="رسالتك..." required></textarea>
+                    <button type="submit">إرسال الرسالة</button>
+                </form>
+                <div id="contactResult"></div>
+            </section>
+        </main>
+        <footer>
+            جميع الحقوق محفوظة &copy; 2025 - حسين رائد السامعي
+        </footer>
+    </div>
+</body>
+</html>
